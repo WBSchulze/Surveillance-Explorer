@@ -1,0 +1,381 @@
+{
+	"excerpts": {
+		"pay_info_private_1": {
+			"title":"How Google Pay Keeps Your Info Private:1",
+			"url":"https://support.google.com/googlepay/answer/10223752",
+			"text":"Personal info, like your name, address, phone number, email address, and device ID or other identifiers: To set up and use cards in Google Pay, for fraud prevention, security and compliance, and how to manage your account, Google uses this info."
+		},
+		"pay_info_private_2": {
+			"title":"How Google Pay Keeps Your Info Private:2",
+			"url":"https://support.google.com/googlepay/answer/10223752",
+			"text":"Financial info, like your credit card or debit card number, what you have bought, credit info, and other financial info: To help you make safe purchases with Google Pay, Google uses this info."
+		},
+		"pay_info_private_3": {
+			"title":"How Google Pay Keeps Your Info Private:3",
+			"url":"https://support.google.com/googlepay/answer/10223752",
+			"text":"Your location: For fraud prevention, security, and compliance purposes when you add a new payment card or transit card to Google Pay, Google uses this info. Based on your Google Account settings, Google might also use your location info to provide location details in your receipts."
+		},
+		"pay_info_private_4": {
+			"title":"How Google Pay Keeps Your Info Private:4",
+			"url":"https://support.google.com/googlepay/answer/10223752",
+			"text":"Installed apps: When you choose to link your bank app to Google Pay, Google uses this info."
+		},
+		
+		"privacy_policy_1": {
+			"title":"Google Privacy Policy:1",
+			"url":"https://policies.google.com/privacy",
+			"text":"Google also collects and uses data that is not associated with your account. For example, when you’re not signed in to a Google Account, we store the information we collect with unique identifiers tied to the browser, application, or device you’re using. This allows us to do things like maintain your preferences across browsing sessions, such as your preferred language or whether to show you more relevant search results or ads based on your activity."
+		},
+		"privacy_policy_2": {
+			"title":"Google Privacy Policy:2",
+			"url":"https://policies.google.com/privacy",
+			"text":"When you’re signed in, we also collect information that we store with your Google Account, which we treat as personal information."
+		},
+		"privacy_policy_3": {
+			"title":"Google Privacy Policy:3",
+			"url":"https://policies.google.com/privacy",
+			"text":"When you create a Google Account, you provide us with personal information that includes your name and a password. You can also choose to add a phone number or payment information to your account. Even if you aren’t signed in to a Google Account, you might choose to provide us with information — like an email address to communicate with Google or receive updates about our services."
+		},
+		"privacy_policy_3": {
+			"title":"Google Privacy Policy:4",
+			"url":"https://policies.google.com/privacy",
+			"text":"We collect information about the apps, browsers, and devices you use to access Google services, which helps us provide features like automatic product updates and dimming your screen if your battery runs low."
+		},		
+		"privacy_policy_5": {
+			"title":"Google Privacy Policy:5",
+			"url":"https://policies.google.com/privacy",
+			"text":"The information we collect includes unique identifiers, browser type and settings, device type and settings, operating system, mobile network information including carrier name and phone number, and application version number. We also collect information about the interaction of your apps, browsers, and devices with our services, including IP address, crash reports, system activity, and the date, time, and referrer URL of your request."
+		},
+		"privacy_policy_6": {
+			"title":"Google Privacy Policy:6",
+			"url":"https://policies.google.com/privacy",
+			"text":"We collect information about your activity in our services, which we use to do things like recommend a YouTube video you might like. The activity information we collect may include:  Terms you search for // Videos you watch // Views and interactions with content and ads // Media (like images, files, audio and video) from your interactions // Purchase activity // People with whom you communicate or share content // Activity on third-party sites and apps that use our services // Chrome browsing history you’ve synced with your Google Account"
+		},
+		"privacy_policy_7": {
+			"title":"Google Privacy Policy:7",
+			"url":"https://policies.google.com/privacy",
+			"text":"We use your information to deliver our services, like processing the terms you search for in order to return results or helping you share content by suggesting recipients from your contacts."
+		},
+		"privacy_policy_8": {
+			"title":"Google Privacy Policy:8",
+			"url":"https://policies.google.com/privacy",
+			"text":"We will share personal information outside of Google if we have a good-faith belief that disclosure of the information is reasonably necessary to: // Respond to any applicable law, regulation,legal process, or enforceable  governmental request. We share information about the number and type of requests we receive from governments in our Transparency Report. // Enforce applicable Terms of Service, including investigation of potential violations. // Detect, prevent, or otherwise address fraud, security, or technical issues. // Protect against harm to the rights, property or safety of Google, our users, or the public."
+		},
+		"privacy_policy_9": {
+			"title":"Google Privacy Policy:9",
+			"url":"https://policies.google.com/privacy",
+			"text":"Categories of Information we collect [...] Identifiers and similar information such as your name and password, phone number, and address, as well as unique identifiers tied to the browser, application, or device you’re using."
+		},
+		"privacy_policy_10": {
+			"title":"Google Privacy Policy:10",
+			"url":"https://policies.google.com/privacy",
+			"text":"Categories of Information we collect [...] Internet, network, and other activity information such as your search terms; views and interactions with content and ads; Chrome browsing history you’ve synced with your Google Account; information about the interaction of your apps, browsers, and devices with our services (like IP address, crash reports, and system activity); and activity on third-party sites and apps that use our services."
+		},
+		"privacy_policy_11": {
+			"title":"Google Privacy Policy:11",
+			"url":"https://policies.google.com/privacy",
+			"text":"Categories of Information we collect [...] Geolocation data, such as may be determined by GPS, IP address, and other data from sensors on or around your device, depending in part on your device and account settings. depending on these settings, this may include precise location data, for example GPS data for Android features like navigation or finding your phone."
+		},
+		"privacy_policy_12": {
+			"title":"Google Privacy Policy:12",
+			"url":"https://policies.google.com/privacy",
+			"text":"Business purposes for which information may be used or disclosed [...] Advertising: Google processes information to provide advertising, including online identifiers, browsing and search activity, and information about your location and interactions with advertisements."
+		},
+		"location_policy_1": {
+			"title":"Google Location Data Policy:1",
+			"url":"https://policies.google.com/technologies/location-data",
+			"text":"How does Google use location information? [...] To make experiences useful // Google may use or save location information to provide people with useful services when they interact with Google products, such as providing locally relevant and faster search results, traffic predictions for people’s daily commutes, and suggestions that take into account a person’s context."
+		},
+		"location_policy_2": {
+			"title":"Google Location Data Policy:2",
+			"url":"https://policies.google.com/technologies/location-data",
+			"text":"How does Google use location information? [...] To help people find things faster and get more helpful results // Search Services History, for example, is a Google account setting that lets signed-in users save activity and associated information like location from services like Search, Maps, and Shopping. When your Personalized Recommendations in Search services setting is on, these services may provide results, curated feeds, and AI responses that are relevant to a general area you’ve searched from in the past."
+		},
+		"location_policy_3": {
+			"title":"Google Location Data Policy:3",
+			"url":"https://policies.google.com/technologies/location-data",
+			"text":"How does Google use location information? [...] To show more relevant ads // Your location information can help Google show you more relevant ads. When you search for something like “shoe stores near me,” location information can be used to show you ads from shoe stores near you. Or, let’s say you’re searching for pet insurance, advertisers might show different benefits in different areas."
+		},
+		"location_policy_4": {
+			"title":"Google Location Data Policy:4",
+			"url":"https://policies.google.com/technologies/location-data",
+			"text":"How does Google use location information? [...] To make experiences more secure // Google uses information about your location to provide some basic services, such as keeping your account safe by detecting unusual activity, or a sign-in from a new city."
+		},
+		"location_policy_5": {
+			"title":"Google Location Data Policy:5",
+			"url":"https://policies.google.com/technologies/location-data",
+			"text":"How device location works // Depending on your device settings, Android devices estimate location by using different inputs, including GPS, sensors (such as accelerometer, gyroscope, magnetometer, and barometer), mobile network signals, and Wi-Fi signals."
+		},
+		"location_policy_6": {
+			"title":"Google Location Data Policy:6",
+			"url":"https://policies.google.com/technologies/location-data",
+			"text":"How does Google know my location? [...] From your IP address // Keep in mind: Devices need an IP address in order to send and receive internet traffic. IP addresses are roughly based on geography. This means that any apps, services, or websites you use, including google.com, may be able to infer and use some information about your general area from your IP address.."
+		}
+	},
+	"elements": [
+	
+		{"data": {"id":"transaction_details",
+				 "class":"observation",
+				 "label":"Transaction Details", 
+				 "description":"What a user buys, with additional data such as when, and from where.", 
+				 "references":["pay_info_private_2","privacy_policy_6"] 
+				 } 
+		 },
+		 {"data": {"id":"gps_location",
+				 "class":"observation", 
+				 "label":"GPS Location", 
+				 "description":"Precise location from a mobile device equipped with GPS.", 
+				 "references":["pay_info_private_3","privacy_policy_11","privacy_policy_12","location_policy_1","location_policy_2","location_policy_5"] 
+				 } 
+		 },
+		{"data": {"id":"installed_apps",
+				 "class":"observation", 
+				 "label":"Installed Apps", 
+				 "description":"The set of apps installed on a mobile device, including bank and payment apps.", 
+				 "references":["pay_info_private_4"] 
+				 } 
+		 },
+		{"data": {"id":"search_terms_entered",
+				 "class":"observation", 
+				 "label":"Search Terms Entered", 
+				 "description":"Text entered into search queries by the user.", 
+				 "references":["privacy_policy_6","privacy_policy_7","privacy_policy_10","privacy_policy_12"] 
+				 } 
+		 },
+		{"data": {"id":"links_visited",
+				 "class":"observation", 
+				 "label":"Links Visited", 
+				 "description":"Which links the user chose to click on in previous queries.", 
+				 "references":["privacy_policy_6","privacy_policy_10","privacy_policy_12"] 
+				 } 
+		 },
+		{"data": {"id":"ip_location",
+				 "class":"observation", 
+				 "label":"IP Location", 
+				 "description":"Coarse user location based on Internet Protocol (IP) address.", 
+				 "references":["pay_info_private_3","privacy_policy_11","privacy_policy_12","location_policy_1","location_policy_2","location_policy_6"] 
+				 } 
+		 },
+		{"data": {"id":"wifi_location",
+				 "class":"observation", 
+				 "label":"Wifi Location", 
+				 "description":"User device location as estimated by triangulation of Wifi signals.", 
+				 "references":["pay_info_private_3","privacy_policy_11","privacy_policy_12","location_policy_1","location_policy_2","location_policy_5"] 
+				 } 
+		 },
+		{"data": {"id":"bot_behavior",
+				 "class":"observation", 
+				 "label":"Bot Behavior", 
+				 "description":"Inauthentic behavior characteristic of bots designed to manipulate services.", 
+				 "references":[] 
+				 } 
+		 },
+		 
+
+		 
+		{"data": {"id":"pay_account",
+				 "class":"identity", 
+				 "label":"Pay Account", 
+				 "description":"An account for the user to use the Pay service.", 
+				 "references":["pay_info_private_1","privacy_policy_3"] 
+				 } 
+		 }, 
+		{"data": {"id":"mobile_ad_id", 
+				 "class":"identity",
+				 "label":"Mobile Advertiser ID", 
+				 "description":"Inbuilt advertiser identifier associated with a mobile device.", 
+				 "references":["pay_info_private_1","privacy_policy_5","privacy_policy_9","privacy_policy_12"] 
+				 } 
+		 }, 
+		{"data": {"id":"moogul_account",
+				 "class":"identity", 
+				 "label":"MOOGUL Account", 
+				 "description":"Central account identity for users of MOOGUL services.", 
+				 "references":["pay_info_private_3","privacy_policy_1","privacy_policy_2","privacy_policy_3"] 
+				 } 
+		 }, 		 
+		{"data": {"id":"name", 
+				 "class":"identity",
+				 "label":"Name", 
+				 "description":"User's personal legal name.", 
+				 "references":["pay_info_private_1","privacy_policy_3","privacy_policy_9"] 
+				 } 
+		 },
+		{"data": {"id":"address", 
+				 "class":"identity",
+				 "label":"Address", 
+				 "description":"User's home address.", 
+				 "references":["pay_info_private_1","privacy_policy_9"] 
+				 } 
+		 },
+		{"data": {"id":"phone_number",
+				 "class":"identity", 
+				 "label":"Phone Number", 
+				 "description":"User's personal phone number.", 
+				 "references":["pay_info_private_1","privacy_policy_3","privacy_policy_5","privacy_policy_9"] 
+				 } 
+		 },
+		{"data": {"id":"email_address", 
+				 "class":"identity",
+				 "label":"Email Address", 
+				 "description":"User's personal email address.", 
+				 "references":["pay_info_private_1","privacy_policy_3"] 
+				 } 
+		 },
+		{"data": {"id":"credit_card", 
+				 "class":"identity",
+				 "label":"Credit Card", 
+				 "description":"User's credit card number.", 
+				 "references":["pay_info_private_1","pay_info_private_2","pay_info_private_3"] 
+				 } 
+		 },
+		{"data": {"id":"bank_account", 
+				 "class":"identity",
+				 "label":"Bank Account", 
+				 "description":"User's bank account, used to pay for purchases.", 
+				 "references":["pay_info_private_2","pay_info_private_4"] 
+				 } 
+		 },
+		{"data": {"id":"ip_address", 
+				 "class":"identity",
+				 "label":"IP Addresss", 
+				 "description":"Internet Protocol (IP) address, used for internet communication.  Assigned by an Internet Service Provider (ISP), and associated with a coarse location.", 
+				 "references":["privacy_policy_5","privacy_policy_10"] 
+				 } 
+		 },
+		{"data": {"id":"access_point_mac", 
+				 "class":"identity",
+				 "label":"Access Point MAC", 
+				 "description":"Wifi source, or mobile service source (e.g., 5G tower), through which the user's device is connected to the internet.  These locations are mapped and have known locations.", 
+				 "references":[] 
+				 } 
+		 },
+		{"data": {"id":"search_session", 
+				 "class":"identity",
+				 "label":"Search Session", 
+				 "description":"HTTP session used to track continuity of a single user visit to the search service.", 
+				 "references":[] 
+				 } 
+		 },
+		{"data": {"id":"search_cookie", 
+				 "class":"identity",
+				 "label":"Search Cookie", 
+				 "description":"Cookie placed on the user's device to track search history for future targeting.", 
+				 "references":[] 
+				 } 
+		 },
+		{"data": {"id":"advertiser_cookie", 
+				 "class":"identity",
+				 "label":"Advertiser Cookie", 
+				 "description":"Cookie placed on the user's device to track interests for advertisement targeting.", 
+				 "references":[] 
+				 } 
+		 },		 
+		{"data": {"id":"advertiser_profile", 
+				 "class":"identity",
+				 "label":"Advertiser Profile", 
+				 "description":"User representation in machine-learning algorithms to represent user history and interests.", 
+				 "references":[] 
+				 } 
+		 },
+		{"data": {"id":"browser_fingerprint", 
+				 "class":"identity",
+				 "label":"Browser Fingerprint", 
+				 "description":"Description of web browser configuration, used as additional data to track a single user in the absence of account logins.", 
+				 "references":["privacy_policy_1","privacy_policy_3","privacy_policy_5","privacy_policy_9"] 
+				 } 
+		 },
+
+
+		 
+		{"data": {"id":"process_payment", 
+				 "class":"response", 
+		         "label":"Process Payment", 
+				 "description":"Coordinate with financial institutions to withdraw money from the user and pay it to the seller.",
+				 "references":[] 
+				 } 
+		 },
+		{"data": {"id":"transaction_receipt", 
+				 "class":"response",  
+		         "label":"Transaction Receipt", 
+				 "description":"Collate transaction details into a receipt to provide records for the user.",
+				 "references":["pay_info_private_3"] 
+				 } 
+		 },
+		 {"data": {"id":"detect_fraud",  
+				 "class":"response", 
+		         "label":"Detect Fraud", 
+				 "description":"Classify an action as likely being malicious or inauthentic.",
+				 "references":["pay_info_private_1","pay_info_private_2","pay_info_private_3","privacy_policy_8","location_policy_4"] 
+				 } 
+		 },
+		 {"data": {"id":"serve_search_results",  
+				 "class":"response", 
+		         "label":"Serve Search Results", 
+				 "description":"Respond to search queries with relevant links for the user.",
+				 "references":["privacy_policy_1","privacy_policy_6","privacy_policy_7","location_policy_1","location_policy_2"] 
+				 } 
+		 },
+		 {"data": {"id":"serve_ads",  
+				 "class":"response", 
+		         "label":"Serve Ads", 
+				 "description":"Provide advertisements tailored to the user's estimated interests.",
+				 "references":["privacy_policy_1","location_policy_1","location_policy_3"] 
+				 } 
+		 },
+		 {"data": {"id":"completion_suggestions",  
+				 "class":"response", 
+		         "label":"Completion Suggestions", 
+				 "description":"Suggest search completions based on partially-entered queries and user interests.",
+				 "references":["location_policy_1"] 
+				 } 
+		 },
+		 {"data": {"id":"report_to_authorities",  
+				 "class":"response", 
+		         "label":"Report to Authorities", 
+				 "description":"Report a user to governmental authorities as a possible threat or law-breaker.",
+				 "references":["pay_info_private_1","pay_info_private_2","pay_info_private_3","privacy_policy_8","location_policy_4"] 
+				 } 
+		 },
+
+		
+		{"data": {"source":"transaction_details", "target":"pay_account", "direction":"bi" } },
+		{"data": {"source":"gps_location", "target":"mobile_ad_id" } },		
+		{"data": {"source":"installed_apps", "target":"mobile_ad_id" } },
+		{"data": {"source":"moogul_account", "target":"pay_account", "direction":"bi" } },
+		{"data": {"source":"moogul_account", "target":"mobile_ad_id", "direction":"bi" } },
+		{"data": {"source":"pay_account", "target":"name", "direction":"bi" } },
+		{"data": {"source":"pay_account", "target":"address", "direction":"bi" } },
+		{"data": {"source":"pay_account", "target":"phone_number", "direction":"bi" } },
+		{"data": {"source":"pay_account", "target":"email_address", "direction":"bi" } },
+		{"data": {"source":"pay_account", "target":"mobile_ad_id", "direction":"bi" } },
+		{"data": {"source":"pay_account", "target":"credit_card", "direction":"bi" } },
+		{"data": {"source":"pay_account", "target":"bank_account", "direction":"bi" } },
+		{"data": {"source":"credit_card", "target":"process_payment" } },
+		{"data": {"source":"bank_account", "target":"process_payment" } },
+		{"data": {"source":"pay_account", "target":"transaction_receipt" } },
+		{"data": {"source":"pay_account", "target":"detect_fraud" } },
+		{"data": {"source":"search_terms_entered", "target":"search_session" } },
+		{"data": {"source":"links_visited", "target":"search_session" } },
+		{"data": {"source":"ip_location", "target":"ip_address", "direction":"bi" } },
+		{"data": {"source":"wifi_location", "target":"access_point_mac", "direction":"bi" } },		
+		{"data": {"source":"access_point_mac", "target":"ip_address", "direction":"bi" } },
+		{"data": {"source":"bot_behavior", "target":"search_session" } },
+		{"data": {"source":"search_cookie", "target":"advertiser_profile" } },
+		{"data": {"source":"advertiser_cookie", "target":"advertiser_profile" } },
+		{"data": {"source":"search_session", "target":"search_cookie", "direction":"bi" } },
+		{"data": {"source":"search_session", "target":"advertiser_cookie", "direction":"bi" } },
+		{"data": {"source":"search_session", "target":"advertiser_profile","direction":"bi" } },
+		{"data": {"source":"search_session", "target":"mobile_ad_id" } },
+		{"data": {"source":"mobile_ad_id", "target":"advertiser_profile" } },
+		{"data": {"source":"search_session", "target":"ip_address", "direction":"bi" } },
+		{"data": {"source":"search_session", "target":"browser_fingerprint" } },
+		{"data": {"source":"browser_fingerprint", "target":"advertiser_profile" } },
+		{"data": {"source":"search_session", "target":"moogul_account", "direction":"bi" } },
+		{"data": {"source":"moogul_account", "target":"advertiser_profile" } },
+		{"data": {"source":"search_session", "target":"serve_search_results" } },
+		{"data": {"source":"search_session", "target":"serve_ads" } },
+		{"data": {"source":"search_session", "target":"completion_suggestions" } },
+		{"data": {"source":"name", "target":"report_to_authorities" } }
+	]
+}
