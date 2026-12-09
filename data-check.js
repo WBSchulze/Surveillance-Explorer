@@ -5,15 +5,32 @@
 //   const { errors, warnings, counts } = checkData(parsedJson);
 //
 // Errors are problems that break the graph or silently change what it shows.
-// Warnings are gaps in the evidence (uncited nodes or edges, unused excerpts).
+// Warnings are gaps in the evidence (uncited or unclassified elements, unused excerpts).
+//
+// Every node and edge should carry:
+//   epistemology: how we know it (see EPISTEMOLOGY below)
+//   reasoning:    why it's in the graph, e.g. "Directly stated in sources", or the
+//                 engineering argument for a Speculated element
+// Elements that aren't Speculated should cite excerpts in `references`.
 
 export const NODE_CLASSES = ["observation", "identity", "response"];
+
+export const EPISTEMOLOGY = {
+  "Official": "Official source, directly addressing surveillance, privacy or data",
+  "Insider": "Inside source, but a peripheral comment, not the purpose of the document",
+  "Outsider": "Outside source",
+  "Speculated": "Systems-engineering judgment, without citations",
+};
 
 export function checkData(data) {
   const errors = [];
   const warnings = [];
-  const counts = { nodes: 0, edges: 0, excerpts: 0 };
+  const counts = {
+    nodes: 0, edges: 0, excerpts: 0,
+    epistemology: Object.fromEntries([...Object.keys(EPISTEMOLOGY), "unclassified"].map((k) => [k, 0])),
+  };
   const uncitedEdges = [];
+  const noReasoning = [];
 
   if (data === null || typeof data !== "object" || Array.isArray(data)) {
     errors.push("The file must contain a JSON object with `excerpts` and `elements`.");
@@ -39,10 +56,30 @@ export function checkData(data) {
     else nodes.push({ i, d });
   });
 
+  // Epistemology and reasoning, shared by nodes and edges.
+  // Returns true if the element is expected to cite excerpts.
+  function checkKnowledge(d, where, id) {
+    const ep = d.epistemology;
+    if (ep === undefined) {
+      counts.epistemology.unclassified++;
+    } else if (!(ep in EPISTEMOLOGY)) {
+      errors.push(`${where}: epistemology must be one of ${Object.keys(EPISTEMOLOGY).join(", ")} (got "${ep}").`);
+      return true;
+    } else {
+      counts.epistemology[ep]++;
+    }
+    if (!d.reasoning) {
+      if (ep === "Speculated") errors.push(`${where}: Speculated, but gives no reasoning.`);
+      else noReasoning.push(id);
+    }
+    return ep !== "Speculated";
+  }
+
   // Nodes
   const nodeIds = new Set();
   for (const { i, d } of nodes) {
-    const where = `Node "${d.id ?? `elements[${i}]`}"`;
+    const id = d.id ?? `elements[${i}]`;
+    const where = `Node "${id}"`;
     if (!d.id) errors.push(`elements[${i}]: node has no id.`);
     else if (nodeIds.has(d.id)) errors.push(`${where}: duplicate node id.`);
     else nodeIds.add(d.id);
@@ -51,7 +88,8 @@ export function checkData(data) {
       errors.push(`${where}: class must be one of ${NODE_CLASSES.join(", ")} (got "${d.class}").`);
     }
     if (!d.description) warnings.push(`${where}: no description.`);
-    if (!d.references?.length) warnings.push(`${where}: cites no excerpts.`);
+    const needsCitation = checkKnowledge(d, where, id);
+    if (needsCitation && !d.references?.length) warnings.push(`${where}: cites no excerpts.`);
   }
 
   // Edges
@@ -72,10 +110,19 @@ export function checkData(data) {
     } else {
       edgeKeys.set(key, i);
     }
-    if (!d.references?.length) uncitedEdges.push(id);
+    const needsCitation = checkKnowledge(d, where, id);
+    if (needsCitation && !d.references?.length) uncitedEdges.push(id);
+  }
+
+  const total = nodes.length + edges.length;
+  if (counts.epistemology.unclassified) {
+    warnings.push(`${counts.epistemology.unclassified} of ${total} nodes and edges have no epistemology.`);
+  }
+  if (noReasoning.length) {
+    warnings.push(`${noReasoning.length} of ${total} nodes and edges have no reasoning.`);
   }
   if (uncitedEdges.length) {
-    warnings.push(`${uncitedEdges.length} of ${edges.length} edges cite no excerpts.`);
+    warnings.push(`${uncitedEdges.length} of ${edges.length} edges cite no excerpts (Speculated edges excepted).`);
   }
 
   // References and excerpts
@@ -99,5 +146,5 @@ export function checkData(data) {
   counts.nodes = nodes.length;
   counts.edges = edges.length;
   counts.excerpts = Object.keys(excerpts).length;
-  return { errors, warnings, counts, uncitedEdges };
+  return { errors, warnings, counts, uncitedEdges, noReasoning };
 }

@@ -17,10 +17,17 @@ try {
   process.exit(1);
 }
 
-const { errors, warnings, counts, uncitedEdges } = checkData(data);
+const { errors, warnings, counts, uncitedEdges, noReasoning } = checkData(data);
 for (const e of errors) console.log(`ERROR: ${e}`);
 for (const w of warnings) console.log(`warning: ${w}`);
-if (verbose && uncitedEdges.length) console.log(`  uncited edges: ${uncitedEdges.join(", ")}`);
-console.log(`\n${path}: ${counts.nodes} nodes, ${counts.edges} edges, ${counts.excerpts} excerpts; ` +
-  `${errors.length} error(s), ${warnings.length} warning(s).`);
+if (verbose && uncitedEdges?.length) console.log(`  uncited edges: ${uncitedEdges.join(", ")}`);
+if (verbose && noReasoning?.length) console.log(`  no reasoning: ${noReasoning.join(", ")}`);
+
+const byKind = Object.entries(counts.epistemology)
+  .filter(([, n]) => n)
+  .map(([k, n]) => `${k} ${n}`)
+  .join(", ");
+console.log(`\n${path}: ${counts.nodes} nodes, ${counts.edges} edges, ${counts.excerpts} excerpts` +
+  (byKind ? ` (epistemology: ${byKind})` : "") +
+  `; ${errors.length} error(s), ${warnings.length} warning(s).`);
 process.exit(errors.length ? 1 : 0);
