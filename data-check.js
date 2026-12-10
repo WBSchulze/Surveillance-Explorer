@@ -22,6 +22,9 @@ export const EPISTEMOLOGY = {
   "Speculated": "Systems-engineering judgment, without citations",
 };
 
+// human / ai: graphs in the repo. custom: graphs saved from the site.
+export const PROVENANCE = ["human", "ai", "custom"];
+
 export function checkData(data) {
   const errors = [];
   const warnings = [];
@@ -35,6 +38,13 @@ export function checkData(data) {
   if (data === null || typeof data !== "object" || Array.isArray(data)) {
     errors.push("The file must contain a JSON object with `excerpts` and `elements`.");
     return { errors, warnings, counts, uncitedEdges };
+  }
+
+  if (!PROVENANCE.includes(data.provenance)) {
+    errors.push(`\`provenance\` must be one of ${PROVENANCE.join(", ")} (got "${data.provenance}").`);
+  }
+  if (data.title !== undefined && typeof data.title !== "string") {
+    errors.push("`title` must be a string.");
   }
 
   const excerpts = data.excerpts ?? {};

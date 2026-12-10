@@ -1,0 +1,10 @@
+{
+	"graphs": [
+		{
+			"id": "quasi-google",
+			"title": "Quasi-Google",
+			"provenance": "human",
+			"path": "graphs/quasi-google/graph.json"
+		}
+	]
+}

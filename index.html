@@ -11,14 +11,36 @@
 </head>
 <body>
 <div id="app-container">
-	<div id="cy"></div>
+	<div id="graph-area">
+		<div id="cy"></div>
+		<p id="graph-empty" class="placeholder-text">No graph loaded.</p>
+	</div>
 	<div id="sidebar">
-		<div class="sidebar-header"><h2 id="panel-title">Node Inspector</h2></div>
-		<div id="panel-content" class="sidebar-content">
-			<p class="placeholder-text">Click on a vertex to view further information.</p>
-		</div>
+		<section id="inspector" class="sidebar-pane">
+			<div class="sidebar-header"><h2 id="panel-title">Inspector</h2></div>
+			<div id="panel-content" class="sidebar-content">
+				<p class="placeholder-text">Click on a vertex or edge to view further information.</p>
+			</div>
+		</section>
+		<section id="picker" class="sidebar-pane">
+			<div class="sidebar-header"><h2>Graphs</h2></div>
+			<div class="sidebar-content">
+				<div id="load-status" role="status"></div>
+				<h3 class="picker-heading">Custom</h3>
+				<div class="picker-buttons">
+					<label class="picker-button">Load from file…
+						<input id="file-input" type="file" accept=".json,application/json" hidden>
+					</label>
+					<button id="save-button" class="picker-button" type="button" disabled>Save to file</button>
+				</div>
+				<h3 class="picker-heading">Human-made</h3>
+				<ul id="list-human" class="graph-list"></ul>
+				<h3 class="picker-heading">AI-generated</h3>
+				<ul id="list-ai" class="graph-list"></ul>
+			</div>
+		</section>
 	</div>
 </div>
-<script src="app.js"></script>
+<script type="module" src="app.js"></script>
 </body>
 </html>
